@@ -1,0 +1,23 @@
+{
+  "modelo": "Perfil historico",
+  "peso_perfil": 1.0,
+  "variables": [
+    "vialidad",
+    "ubicacion",
+    "sentido",
+    "tramo",
+    "hora_cat",
+    "dia_cat",
+    "hora",
+    "dia_semana",
+    "fin_semana",
+    "hora_sin",
+    "hora_cos",
+    "dia_sin",
+    "dia_cos"
+  ],
+  "iteraciones": {
+    "CatBoost profundidad 6": 992,
+    "CatBoost profundidad 8": 998
+  }
+}
